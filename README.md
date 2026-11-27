@@ -1,6 +1,7 @@
 # gitea-translate-RUS
 Полный перевод интерфейса Gitea.
 За основу взят оригинальный файл англоязычной локализации locale_en-US.json
+<img width="1912" height="914" alt="image" src="https://github.com/user-attachments/assets/1e4b5d0a-8796-4a3d-bf9b-d113bef0e807" />
 
 ## Установка
 1. Скопировать файл в директорию к данным приложения, например: `/var/lib/gitea/custom/options/locale`
