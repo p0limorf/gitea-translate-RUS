@@ -4,7 +4,7 @@
 <img width="1912" height="914" alt="image" src="https://github.com/user-attachments/assets/e52ded88-d71a-4cee-869b-fa1cc1d9b825" />
 
 ## Установка
-1. Скопировать файл в директорию к данным приложения, например: `/var/lib/gitea/custom/options/locale`
+1. Скопировать файл в директорию к данным приложения, например: `$GITEA_CUSTOM/custom/options/locale`
 
 `sudo cp locale_ru-RU.json /var/lib/gitea/custom/options/locale/locale_ru-RU.json`
 
