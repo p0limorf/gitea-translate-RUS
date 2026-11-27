@@ -1,2 +1,3 @@
 # gitea-translate-RUS
-Full translate to Russian
+Полный перевод интерфейса Gitea.
+За основу взят оригинальный файл англоязычной локализации locale_en-US.json
