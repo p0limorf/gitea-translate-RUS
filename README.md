@@ -1,6 +1,6 @@
 # gitea-translate-RUS
 Полный перевод интерфейса Gitea 28.4.0.
-За основу взят оригинальный файл англоязычной локализации locale_en-US.json
+За основу взят оригинальный файл англоязычной локализации locale_en-US.json, количество строк совпадает.
 <img width="1912" height="914" alt="image" src="https://github.com/user-attachments/assets/1e4b5d0a-8796-4a3d-bf9b-d113bef0e807" />
 
 ## Установка
